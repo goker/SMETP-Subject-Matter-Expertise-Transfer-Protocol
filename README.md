@@ -63,7 +63,7 @@ Methodology review: three LLM judges, majority verdict **"partially"**. One judg
 - **Check how it was measured.** [Methods](docs/benchmarks/2026-10-credit-risk-methods.md) · [Methodology review](docs/benchmarks/methodology-review.md) · [Full report](docs/benchmarks/2026-10-credit-risk.md)
 - **See the pitch.** [Pitch deck (PDF, public copy)](docs/presentations/smetp-campaign.pdf) · [Pitch deck (Google Slides)](https://docs.google.com/presentation/d/1f7bCEAktVLKlUVZo5MYdazvQvN-8L3me0Zp4V01mn_Q/edit) (may ask you to sign in until sharing is opened) · [What changed since the deck](docs/presentations/README.md)
 - **Visit the site.** [ieataiforbreakfast.com](https://ieataiforbreakfast.com) · [Discovery (free)](https://ieataiforbreakfast.com/discover)
-- **Free demo — coming on ieataiforbreakfast.com.** Not live yet.
+- **Try a capture free.** [ieataiforbreakfast.com/discover](https://ieataiforbreakfast.com/discover) runs a 5-minute capture with no signup.
 - **Tell us what to capture next.** Open an Issue with the domain-request template.
 
 ```bash
